@@ -7,7 +7,7 @@ export const profile = {
   phone: "+880 1760083176",
   location: "Ulipur, Kurigram, Bangladesh",
   github: "https://github.com/arifulislam7979",
-  linkedin: "https://linkedin.com/in/arifulislam",
+  linkedin: "https://www.linkedin.com/in/md-ariful-islam-dev2550/",
   avatar: "/images/my-hero-image.jpg",
   resume: "/Curriculum Vitae (5).pdf",
 };
