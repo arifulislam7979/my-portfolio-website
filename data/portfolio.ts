@@ -191,7 +191,7 @@ export const contactLinks = [
   {
     label: "LinkedIn",
     value: "linkedin.com/in/arifulislam",
-    href: "https://linkedin.com/in/arifulislam",
+    href: "https://www.linkedin.com/in/md-ariful-islam-dev2550/",
     external: true,
   },
 ];
